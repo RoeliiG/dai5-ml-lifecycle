@@ -1,0 +1,18 @@
+CarDekho Used Cars
+
+Each row represents a used vehicle listing. The goal is to predict the vehicle's selling price from its characteristics.
+
+brand: Brand name of the particular car.
+vehicle_age: Age of the vehicle in years.
+km_driven: Total number of kilometres driven.
+seller_type: Type of seller
+fuel_type: Type of fuel used by the vehicle.
+transmission_type: Transmission type
+mileage: Reported fuel efficiency of the vehicle, the number of kilometer the car runs per litre.
+engine: Engine capacity in cc(cubic centimeters)
+max_power: Maximum engine power in BHP.
+seats: Total number of seats in car.
+selling_price: Selling price of the used vehicle. This is the target variable.
+seller_type_id: Internal numeric code representing the seller category.
+final_transaction_value: Final transaction amount including applicable platform or processing charges.
+listing_platform: Marketplace or platform through which the vehicle was listed.
